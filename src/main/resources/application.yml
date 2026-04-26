@@ -1,0 +1,14 @@
+spring:
+  application:
+   name: homework-contacts
+  profiles:
+    active: init
+
+app:
+  inputForm: "Введите контакт в формате: ФИО; +79991112233; my@mal.ru"
+  checkInputFormRegex: "[А-Яа-яё\\s]+;\\s?\\+[7|8][0-9]{10};\\s?.+@\\S+\\.[a-z]+"
+  exception: "не соответсвует формату ввода. Попробуйте снова"
+
+file:
+  path: data/Contacts.txt
+  import: default-contacts.txt
