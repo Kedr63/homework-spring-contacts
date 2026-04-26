@@ -2,7 +2,7 @@ spring:
   application:
    name: homework-contacts
   profiles:
-    active: init
+    active: default
 
 app:
   inputForm: "Введите контакт в формате: ФИО; +79991112233; my@mal.ru"
