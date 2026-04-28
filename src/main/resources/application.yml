@@ -11,4 +11,4 @@ app:
 
 file:
   path: data/Contacts.txt
-  import: default-contacts.txt
+  import: init-contacts.txt

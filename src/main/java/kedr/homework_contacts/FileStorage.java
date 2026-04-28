@@ -11,8 +11,4 @@ public class FileStorage {
 
     @Value("${file.path}")
     private String path;
-
-//    public String getPath() {
-//        return path;
-//    }
 }

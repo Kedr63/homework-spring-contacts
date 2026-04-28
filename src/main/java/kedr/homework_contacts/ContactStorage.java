@@ -8,7 +8,6 @@ public interface ContactStorage {
     void deleteByEmail(String email);
     void printContacts();
     List<String> getContactsLines();
-    List<Contact> getContactsList();
 
 
 

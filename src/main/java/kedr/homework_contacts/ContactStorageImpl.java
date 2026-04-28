@@ -43,8 +43,8 @@ public class ContactStorageImpl implements ContactStorage {
     public void printContacts() {
         StringBuilder builder = new StringBuilder();
         for (Contact contact : contactList){
-            builder.append(contact.getFullName()).append("|");
-            builder.append(contact.getPhoneNumber()).append("|");
+            builder.append(contact.getFullName()).append(" | ");
+            builder.append(contact.getPhoneNumber()).append(" | ");
             builder.append(contact.getEmail()).append("\n");
         }
         System.out.println(builder);
@@ -64,8 +64,4 @@ public class ContactStorageImpl implements ContactStorage {
         return contactToString;
     }
 
-    @Override
-    public List<Contact> getContactsList() {
-        return List.of();
-    }
 }

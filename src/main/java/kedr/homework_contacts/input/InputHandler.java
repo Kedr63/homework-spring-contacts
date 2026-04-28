@@ -6,5 +6,4 @@ public interface InputHandler {
 
     void readerInfoFromUser() throws IOException;
     void writeContactStorageToFile() throws IOException;
-   // Contact mappingInputToContact(String input);
 }

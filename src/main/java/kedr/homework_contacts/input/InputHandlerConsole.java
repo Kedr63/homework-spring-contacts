@@ -40,22 +40,21 @@ public class InputHandlerConsole implements InputHandler {
     public void readerInfoFromUser() {
         String input;
         Scanner scanner = new Scanner(System.in);
+        label:
         while (true) {
             System.out.println(dataConfig.getInputForm());
             input = scanner.nextLine();
 
-            if (input.equals("exit")) {
-                break;
-            }
-            if (input.equals("print")){
-                contactStorage.printContacts();
-                continue;
-            }
-            if (input.equals("delete contact")){
-              //  Scanner scannerEmail = new Scanner(System.in);
-               String email = scanner.nextLine();
-               contactStorage.deleteByEmail(email);
-               continue;
+            switch (input) {
+                case "exit":
+                    break label;
+                case "print":
+                    contactStorage.printContacts();
+                    continue;
+                case "delete contact":
+                    String email = scanner.nextLine();
+                    contactStorage.deleteByEmail(email);
+                    continue;
             }
 
             try {
@@ -86,5 +85,4 @@ public class InputHandlerConsole implements InputHandler {
             Files.writeString(path, line, StandardCharsets.UTF_8);
         }
     }
-
 }

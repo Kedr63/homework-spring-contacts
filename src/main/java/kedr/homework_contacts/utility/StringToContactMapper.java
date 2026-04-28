@@ -11,7 +11,8 @@ import java.util.List;
 @Component
 public abstract class StringToContactMapper {
 
-    /**  Здесь в метод класса InputHandlerConsole (singleton) внедряю бин Contact (prototype). Для этого применяется @Lookup в созданном
+    /**  Здесь в метод класса StringToContactMapper (singleton) внедряю бин Contact (prototype).
+     * Для этого применяется @Lookup в созданном
      * абстракном методе и основной класс делается тоже абстрактным */
     public Contact mappingInputToContact(String input) {
         Contact contact = createContact();
